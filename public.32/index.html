@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Welcome to the Calculator App</h1>
+    <p>This is a simple calculator application.</p>
+   <div class="calculator">
+    <input type="text" id="inputresult" placeholder="0">
+    <div class="btn">
+        <button onclick="ClearAll()" class="syntific-oprater">Clear</button>
+        <button onclick="Backspace()" class="operators">Backspace</button>
+        <button onclick="Enter()" class="operators">Enter</button>
+    </div>
+    <div class="btn">
+        <button onclick="expfunction()" class="syntific-oprater" >exp</button>
+        <button onclick="getValue('7')" class="syntific-btn">7</button>
+        <button onclick="getValue('8')" class="syntific-btn">8</button>
+        <button onclick="getValue('9')" class="syntific-btn">9</button>
+        <button onclick="getValue('/')" class="syntific-btn">/</button>
+    </div>
+    <div class="btn">
+        <button onclick="ln()" class="syntific-oprater" >In</button>
+        <button onclick="getValue('4')" class="syntific-btn">4</button>
+        <button onclick="getValue('5')" class="syntific-btn">5</button>
+        <button onclick="getValue('6')" class="syntific-btn">6</button>
+        <button onclick="getValue('*')" class="syntific-btn">*</button>
+    </div>
+    <div class="btn">
+        <button onclick="squareRoot()" class="syntific-oprater" >sqrt</button>
+        <button onclick="getValue('1')" class="syntific-btn">1</button>
+        <button onclick="getValue('2')" class="syntific-btn">2</button>
+        <button onclick="getValue('3')" class="syntific-btn">3</button>
+        <button onclick="getValue('-')" class="syntific-btn">-</button>
+    </div>
+    <div class="btn">
+        <button onclick="square('sq')" class="syntific-oprater" >sq</button>
+        <button onclick="getValue('0')" class="syntific-btn">0</button>
+        <button onclick="getValue('.')" class="syntific-btn">.</button>
+        <button onclick="getValue('+/-')" class="syntific-btn">+/-</button>
+        <button onclick="getValue('+')" class="syntific-btn">+</button>
+    </div>
+    <div class="btn">
+        <button onclick="getValue('(')" class="syntific-oprater" >(</button>
+        <button onclick="cos('cos')" class="syntific-btn" >cos</button>
+        <button onclick="sin('sin')" class="syntific-btn" >sin</button>
+        <button onclick="tan('tan')" class="syntific-btn" >tan</button> 
+        <button onclick="getValue(')')" class="syntific-btn">)</button>
+    </div>
+</div>
+    <script src="app.js"></script>
+    
+    
+</body>
+</html>
